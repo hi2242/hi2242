@@ -25,6 +25,8 @@
 | 2026.10 | morluto | [REA](https://github.com/morluto/rea) | [관련 이슈](https://github.com/morluto/rea/issues/3820) | [관련 PR](https://github.com/morluto/rea/pull/3821) | Issue & PR Contribution |
 
 ### 🏆 Activities & Awards
+**🎓 삼성청년 SW·AI 아카데미 (SSAFY)** 중도퇴소(조기취업) `2026.07 ~ 2026.11`
+
 **🎓 삼성전자 DX부문 2026 S/W 알고리즘 캠프** 수료 `2026.01 ~ 2026.03`
 
 **🎓 현대자동차그룹 소프티어 웹 프론트엔드 7기** 수료 `2025.12 ~ 2026.02`
